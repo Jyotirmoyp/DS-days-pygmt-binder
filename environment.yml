@@ -1,0 +1,9 @@
+name: pygmt-course
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pygmt          # pulls in GMT itself from conda-forge
+  - jupyterlab
+  - numpy
+  - matplotlib
